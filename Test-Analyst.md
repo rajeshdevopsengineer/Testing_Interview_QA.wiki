@@ -15,6 +15,7 @@ I have structured the questions into **10 sections (50 each)** so you can revise
 10. **Soft Skills, Communication, Stakeholder Handling & Real-Time Challenges (50)**
 
 ---
+## **Section 1 – Test Planning, Estimation & Strategy (50 Questions)**
 
 ### **1. How would you estimate the testing effort for a large enterprise application with multiple integrations?**
 
