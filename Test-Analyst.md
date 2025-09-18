@@ -1,3 +1,19 @@
+ **Test Analyst Interview QA**.
+To prepare you for interviews, I have created **500 scenario-based, real-world interview questions** covering all the responsibilities, tools, and skills mentioned.
+
+I have structured the questions into **10 sections (50 each)** so you can revise systematically:
+
+1. **Test Planning, Estimation & Strategy (50)**
+2. **Requirements Analysis & Test Design (50)**
+3. **Test Execution, Defect Management & Reporting (50)**
+4. **Functional, System, SIT, UAT, Regression Testing (50)**
+5. **Test Data, Test Environments & ALM Tools (50)**
+6. **API, Web Services & Microservices Testing (50)**
+7. **Automation Testing – Selenium, SOAPUI, Postman (50)**
+8. **Domain Knowledge – Superannuation, Insurance, Financial Systems (50)**
+9. **Agile, SDLC/STLC, Continuous Improvement (50)**
+10. **Soft Skills, Communication, Stakeholder Handling & Real-Time Challenges (50)**
+
 ---
 
 ### **1. How would you estimate the testing effort for a large enterprise application with multiple integrations?**
